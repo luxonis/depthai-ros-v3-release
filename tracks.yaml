@@ -18,8 +18,8 @@ tracks:
     - git-bloom-generate -y rosdynrpm --prefix release/:{ros_distro} :{ros_distro}
       -i :{release_inc} --require-os fedora rhel
     devel_branch: develop-old
-    last_release: v3.2.1-humble
-    last_version: 3.2.1
+    last_release: v3.3.0-humble
+    last_version: 3.3.0
     name: depthai-ros
     patches: null
     release_inc: '1'
@@ -28,7 +28,7 @@ tracks:
     ros_distro: humble
     vcs_type: git
     vcs_uri: https://github.com/luxonis/depthai-ros.git
-    version: :{auto}
+    version: 3.3.0
   jazzy:
     actions:
     - bloom-export-upstream :{vcs_local_uri} :{vcs_type} --tag :{release_tag} --display-uri
