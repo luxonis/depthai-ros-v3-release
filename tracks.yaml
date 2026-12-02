@@ -17,14 +17,14 @@ tracks:
       :{release_inc} --os-name rhel
     - git-bloom-generate -y rosdynrpm --prefix release/:{ros_distro} :{ros_distro}
       -i :{release_inc} --require-os fedora rhel
-    devel_branch: v3_humble
+    devel_branch: develop-old
     last_release: v3.2.1-humble
     last_version: 3.2.1
     name: depthai-ros
     patches: null
     release_inc: '1'
     release_repo_url: git@github.com:luxonis/depthai-ros-v3-release.git
-    release_tag: :{ask}
+    release_tag: old-:{version}
     ros_distro: humble
     vcs_type: git
     vcs_uri: https://github.com/luxonis/depthai-ros.git
@@ -46,14 +46,14 @@ tracks:
       :{release_inc} --os-name rhel
     - git-bloom-generate -y rosdynrpm --prefix release/:{ros_distro} :{ros_distro}
       -i :{release_inc} --require-os fedora rhel
-    devel_branch: v3_jazzy
+    devel_branch: develop-old
     last_release: v3.2.1-jazzy
     last_version: 3.2.1
     name: upstream
     patches: null
     release_inc: '1'
     release_repo_url: git@github.com:luxonis/depthai-ros-v3-release.git
-    release_tag: :{ask}
+    release_tag: old-:{version}
     ros_distro: jazzy
     vcs_type: git
     vcs_uri: https://github.com/luxonis/depthai-ros.git
