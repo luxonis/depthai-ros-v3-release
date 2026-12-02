@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.10.2) # CMake version in Ubuntu 18.04 LTS
 project(
   depthai_examples_v3
-  VERSION 3.2.1
+  VERSION 3.5.0
   LANGUAGES CXX C)
 
 set(CMAKE_CXX_STANDARD 17)
@@ -39,7 +39,8 @@ set(dependencies
     ${std_msgs_TARGETS}
     ${vision_msgs_TARGETS})
 
-include_directories(include ${ament_INCLUDE_DIRS})
+# Prefer v3 bridge headers when the v2 package also exports the underlay include root.
+include_directories(include ${depthai_bridge_v3_INCLUDE_DIRS} ${ament_INCLUDE_DIRS})
 
 macro(add_example node_name node_src)
     add_executable("${node_name}" "${node_src}")
