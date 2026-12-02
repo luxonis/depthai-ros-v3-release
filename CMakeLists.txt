@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.10.2)  # CMake version in Ubuntu 18.04 LTS
 
-project(depthai_ros_msgs_v3 VERSION 3.3.0)
+project(depthai_ros_msgs_v3 VERSION 3.5.0)
 
 if(POLICY CMP0057)
     cmake_policy(SET CMP0057 NEW)
@@ -27,8 +27,6 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/ImuWithMagneticField.msg"
   "msg/TrackedFeature.msg"
   "msg/TrackedFeatures.msg"
-  # "msg/ImageMarker.msg"
-  # "msg/ImageMarkerArray.msg"
   "msg/SpatialDetection.msg"
   "msg/SpatialDetectionArray.msg"
   "msg/TrackDetection2D.msg"
